@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="18dp"
+    android:paddingHorizontal="8dp"
+    android:background="@drawable/card_bg"
+    android:layout_marginBottom="10dp"
+    android:elevation="0.5dp">
+
+    <TextView
+        android:id="@+id/txtNo"
+        android:layout_width="30dp"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:textSize="13sp"
+        android:textColor="#1E293B"
+        android:gravity="center"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/txtNis"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:text="230040001"
+        android:textSize="13sp"
+        android:textColor="#334155"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/txtNama"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="Budi Santoso"
+        android:textSize="13sp"
+        android:textColor="#1E293B"
+        android:gravity="center"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/txtKelas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="12"
+        android:textSize="13sp"
+        android:textColor="#334155"
+        android:gravity="center"/>
+
+    <LinearLayout
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/btnEdit"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_edit"
+            android:padding="8dp"
+            android:background="@drawable/input_bg"
+            android:backgroundTint="#EEF2FF"
+            android:layout_marginEnd="8dp"/>
+
+        <ImageView
+            android:id="@+id/btnHapus"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_delete"
+            android:padding="8dp"
+            android:background="@drawable/input_bg"
+            android:backgroundTint="#FEF2F2"/>
+    </LinearLayout>
+</LinearLayout>

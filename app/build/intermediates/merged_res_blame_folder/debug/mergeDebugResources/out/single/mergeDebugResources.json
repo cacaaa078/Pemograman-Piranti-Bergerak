@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_grad_cap.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_grad_cap.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/layout_activity_daftar_siswa.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/layout/activity_daftar_siswa.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_person.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_users.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_users.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_shield.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_shield.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_btn_orange.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/btn_orange.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/layout_item_siswa_table.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/layout/item_siswa_table.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_input_bg.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/input_bg.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_lock.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_eye.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_eye.xml"
+    },
+    {
+        "merged": "com.example.sistemkelolasiswa.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.sistemkelolasiswa.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_logo_bg.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/logo_bg.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_search.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_back.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/layout_activity_login.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_bg_gradient.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_id_card.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_id_card.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_btn_danger.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/btn_danger.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_btn_primary.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/btn_primary.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_book.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_book.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_save.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_save.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_delete.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_mail.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_mail.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_summary_card_bg.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/summary_card_bg.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_arrow_forward.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/layout_activity_database.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/layout/activity_database.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_card_bg.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_star.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-debug-4:/drawable_ic_edit.xml.flat",
+        "source": "/Users/callistaangelina/.gradle/daemon/9.0-milestone-1/com.example.sistemkelolasiswa.app-main-6:/drawable/ic_edit.xml"
+    }
+]

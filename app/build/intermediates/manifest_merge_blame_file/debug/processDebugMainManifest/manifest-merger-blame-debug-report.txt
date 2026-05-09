@@ -1,0 +1,52 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.sistemkelolasiswa"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:2:5-12:19
+12        android:allowBackup="true"
+12-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:2:18-44
+13        android:debuggable="true"
+14        android:extractNativeLibs="false"
+15        android:label="Sistem Kelola Siswa"
+15-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:2:77-112
+16        android:resizeableActivity="true"
+16-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:2:113-146
+17        android:testOnly="true"
+18        android:theme="@style/AppTheme" >
+18-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:2:45-76
+19        <activity android:name="com.example.sistemkelolasiswa.MainActivity" />
+19-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:3:9-50
+19-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:3:19-47
+20        <activity android:name="com.example.sistemkelolasiswa.DaftarSiswaActivity" />
+20-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:4:9-57
+20-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:4:19-54
+21        <activity android:name="com.example.sistemkelolasiswa.DatabaseActivity" />
+21-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:5:9-54
+21-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:5:19-51
+22        <activity
+22-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:6:9-11:20
+23            android:name="com.example.sistemkelolasiswa.LoginActivity"
+23-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:6:19-48
+24            android:exported="true" >
+24-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:6:49-72
+25            <intent-filter>
+25-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:7:13-10:29
+26                <action android:name="android.intent.action.MAIN" />
+26-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:8:17-69
+26-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:8:25-66
+27
+28                <category android:name="android.intent.category.LAUNCHER" />
+28-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:9:17-77
+28-->/Users/callistaangelina/Downloads/SistemKelolaSiswa_AndroidJava/app/src/main/AndroidManifest.xml:9:27-74
+29            </intent-filter>
+30        </activity>
+31    </application>
+32
+33</manifest>
